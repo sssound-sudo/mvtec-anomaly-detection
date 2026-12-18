@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pt
+*.pth
+mvtec_anomaly_detection/
+*.cache
+.DS_Store
